@@ -2,7 +2,6 @@
 
 <h3 align="center">NGUYEN MANH KHANG // AI SAFETY</h3>
 <p align="center"><i>AI is humanitarian at core.</i></p>
-<p align="center">Raised on stories where the machine chose to care.<br>Now working on a future where that's just how things grow.</p>
 
 <img src="assets/ui/divider-vine.svg" width="100%" alt="">
 
